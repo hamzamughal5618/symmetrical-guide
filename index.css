@@ -1,0 +1,234 @@
+/* CSS GLOABAL RESET */
+body {
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    background: linear-gradient(90deg, rgb(207, 207, 207), rgb(176, 176, 176));
+}
+
+
+/* NAVIGATION BAR SETTINGS */
+#navbar {
+    display: block;
+    margin: auto;
+    opacity: 0;
+    transform: translateY(-100px);
+    animation: slideDown 1s ease forwards;
+}
+
+#navbar::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 90%;
+    height: 100px;
+    background: rgb(184, 184, 184);
+    box-shadow: 3px 3px 10px;
+    border-radius: 12px;
+    z-index: -1;
+}
+
+#navbar ul {
+    display: flex;
+    gap: 50px;
+    list-style: none;
+    margin-left: 600px;
+}
+
+#navbar ul li {
+    margin-top: 40px;
+    position: relative;
+}
+
+#navbar ul li a {
+    font-size: 1.1rem;
+    text-decoration: none;
+    color: black;
+    padding: 10px 20px;
+    font-family: 'Capriola', 'sans-serif';
+}
+
+#navbar ul li a:hover {
+    color: white;
+    background-color: black;
+    border-radius: 50px;
+    transition: all 0.5s ease-in-out;
+}
+
+#logo {
+    height: 80px;
+    width: 120px;
+    display: block;
+    margin-top: -89px;
+    margin-left: 120px;
+}
+
+#logo:hover {
+    height: 82px;
+    width: 122px;
+    transition: all 0.5s ease-in-out;
+}
+
+.horfhay a {
+    display: inline-block;
+}
+
+.font {
+    text-align: center;
+}
+
+.font h2 {
+    font-size: 1.7rem;
+    padding: 20px;
+    background-color: black;
+    border-radius: 20px;
+    display: inline-block;
+    margin-top: 100px;
+    color: white;
+    font-family: 'Capriola', 'sans-serif';
+    transform: translateX(-100px);
+    animation: slideLeft 1s ease-in-out forwards;
+}
+
+.font p {
+    font-size: 1.1rem;
+    text-align: center;
+    margin-top: 50px;
+    margin-left: 50px;
+    margin-right: 50px;
+    font-family: 'Ubuntu', 'sans-serif';
+    padding: 20px;
+    border: 5px solid #cb0105;
+    border-top-color: transparent;
+    border-bottom-color: transparent;
+}
+
+@keyframes slideDown {
+    0% {
+        opacity: 0;
+        transform: translateY(-100px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideLeft {
+    0% {
+        opacity: 0;
+        transform: translateX(-100px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.hr1 {
+    margin-top: 100px;
+    margin-left: 50px;
+    margin-right: 50px;
+    border: none;
+    height: 2px;
+    background: linear-gradient(to right, black, red);
+}
+
+.heading {
+    text-align: center;
+    margin-top: 50px;
+}
+
+.h2 {
+    font-family: 'Capriola', 'sans-serif';
+    margin-top: 0px;
+    font-size: 1.7rem;
+    padding: 20px;
+    background-color: black;
+    border-radius: 20px;
+    display: inline-block;
+    margin: auto;
+    color: white;
+    font-family: 'Capriola', 'sans-serif';
+}
+
+.about {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    text-align: justify;
+    gap: 3rem;
+}
+
+.information {
+    border: 3px solid black;
+    border-radius: 20px;
+    margin: auto;
+    height: auto;
+    width: 614px;
+    margin-top: 50px;
+    margin-bottom: 10px;
+}
+
+.information p {
+    padding: 10px;
+    font-family: 'Ubuntu', 'sans-serif';
+}
+
+.btn1 {
+    padding: 20px;
+    background-color: black;
+    color: white;
+    font-family: 'Capriola', 'sans-serif';
+    display: block;
+    margin: auto;
+    margin-bottom: 10px;
+    border-radius: 40px;
+    cursor: pointer;
+    width: 120px;
+    height: 60px;
+}
+
+.btn1:hover {
+    transition: all 0.3s ease-in-out;
+    width: 125px;
+    height: 65px;
+    box-shadow: 3px 3px 10px black;
+}
+
+.button {
+    text-align: center;
+}
+
+.button a {
+    display: inline-block;
+    text-decoration: none;
+}
+
+.ftr {
+    background-color: black;
+    color: whitesmoke;
+    font-family: 'Ubuntu', 'sans-serif';
+    text-align: center;
+    margin-left: 45px;
+    margin-right: 45px;
+    border-radius: 5px;
+}
+
+span {
+    color: #cb0105;
+    font-size: 1.7rem;
+    font-family: 'Capriola', 'sans-serif';
+}
+
+span1 {
+    color: #cb0105;
+    font-family: 'Capriola', 'sans-serif';
+}
+
+span2{
+    display: none;
+}
